@@ -1,7 +1,4 @@
 
-  # Futuristic Landing Page Design
-
-  This is a code bundle for Futuristic Landing Page Design. The original project is available at https://www.figma.com/design/uHjSgLgBlQkQZg4DaGJKwX/Futuristic-Landing-Page-Design.
 
   ## Running the code
 
